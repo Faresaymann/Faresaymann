@@ -2,7 +2,7 @@
 
 <p align="left">
   <b>Full-Stack Software Engineer — B.Sc. Computer Science @ Ain Shams University</b><br/>
-  <i>Currently a Product Data Analyst Intern @ Valeo (R&D Center), building serverless internal web apps & AI-assisted workflows.</i>
+  <i>Currently a Product Data Analyst Intern @ Valeo (R&D Center), building serverless internal web apps, Python automation & AI-assisted workflows.</i>
 </p>
 
 <p align="left">
@@ -16,7 +16,7 @@
 ### 💼 Experience & Background
 
 - **Valeo (R&D Center)** — *Product Data Analyst Intern* `(Jun 2026 – Present)`
-  - *Developing serverless internal web apps (JavaScript, Google Apps Script) and applying AI-first, specs-driven workflows with Google Gemini.*
+  - *Engineered the serverless Valeo Oceania Parts Catalog Dashboard (HTML/CSS/JS, Apps Script) tracking 27K+ vehicle applications & 9 regional projects; built Python automation for 20K–80K+ catalog records using AI-first workflows (Google Gemini).*
 - **Information Technology Institute (ITI)** — *Software Engineering Intern* `(Jun 2024 – Jul 2024)`
   - *Engineered responsive React/Redux dashboards and REST API integrations, reducing client-side rendering latency by 25%.*
 - **Ain Shams University** — *B.Sc. in Computer Science* `(Graduated Sep 2025)`
@@ -44,7 +44,7 @@
 
 ### 🔭 Focus Areas
 
-- ⚙️ **Full-Stack & Backend Engineering** — Building scalable REST APIs and web applications with Java, Spring Boot, Node.js, React, and Angular.
+- ⚙️ **Full-Stack & Backend Engineering** — Building scalable REST APIs and web applications with Java, Spring Boot, Node.js, Python, React, and Angular.
 - 🤖 **AI-First & Serverless Workflows** — Leveraging Google Gemini (Code Assist, Prompt Engineering) and serverless cloud tools (Apps Script, Firebase/Firestore, GCP Fundamentals) with human-in-the-loop verification.
 - 🧠 **Competitive Programming** — Solved 285+ algorithmic problems in C++ across Codeforces (Pupil, 1288 Max) and LeetCode.
 
@@ -65,6 +65,7 @@
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
   <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
