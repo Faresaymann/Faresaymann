@@ -1,11 +1,12 @@
-# 👋 初めまして, I'm Fares Ayman (ファレス・アイマン)
+# 👋 Hi, I'm Fares Ayman
 
 <p align="left">
-  <b>Data Analytics @ Valeo — B.Sc. Computer Science @ Ain Shams University</b>
+  <b>Full-Stack Software Engineer — B.Sc. Computer Science @ Ain Shams University</b><br/>
+  <i>Currently a Product Data Analyst Intern @ Valeo (R&D Center), building serverless internal web apps & AI-assisted workflows.</i>
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Valeo-Data_Analyst-00B2A9?style=flat&logo=valeo&logoColor=white" alt="Valeo" />
+  <img src="https://img.shields.io/badge/Valeo-R%26D_Intern-00B2A9?style=flat&logo=valeo&logoColor=white" alt="Valeo" />
   <img src="https://img.shields.io/badge/Ain_Shams-CS_Graduate-C0392B?style=flat" alt="Ain Shams" />
   <img src="https://img.shields.io/badge/Cairo-EG-000000?style=flat" alt="Cairo" />
 </p>
@@ -14,9 +15,11 @@
 
 ### 💼 Experience & Background
 
-* **Valeo** — *Data Analyst, Business Intelligence & Automation* `(Jun 2026 – Present)`
-  * *Building automated ETL pipelines, data integration workflows, & executive BI dashboards.*
-* **Ain Shams University** — *B.Sc. in Computer Science* `(Graduated 2025)`
+- **Valeo (R&D Center)** — *Product Data Analyst Intern* `(Jun 2026 – Present)`
+  - *Developing serverless internal web apps (JavaScript, Google Apps Script) and applying AI-first, specs-driven workflows with Google Gemini.*
+- **Information Technology Institute (ITI)** — *Software Engineering Intern* `(Jun 2024 – Jul 2024)`
+  - *Engineered responsive React/Redux dashboards and REST API integrations, reducing client-side rendering latency by 25%.*
+- **Ain Shams University** — *B.Sc. in Computer Science* `(Graduated Sep 2025)`
 
 ---
 
@@ -39,55 +42,58 @@
 
 ---
 
-### 🔭 Mission Overview
+### 🔭 Focus Areas
 
-* 📊 **Data Engineering & BI** — Automating ETL pipelines, data integration, and transformation workflows for 80K+ catalog records into Power BI & Tableau.
-* ⚙️ **Backend Architect** — Experienced in Java Spring Boot, Domain-Driven Design (DDD), Clean Architecture, and fault-tolerant REST APIs.
-* 🧠 **Competitive Programmer** — Codeforces Pupil (1288 Max) with 250+ problem-solving achievements.
+- ⚙️ **Full-Stack & Backend Engineering** — Building scalable REST APIs and web applications with Java, Spring Boot, Node.js, React, and Angular.
+- 🤖 **AI-First & Serverless Workflows** — Leveraging Google Gemini (Code Assist, Prompt Engineering) and serverless cloud tools (Apps Script, Firebase/Firestore, GCP Fundamentals) with human-in-the-loop verification.
+- 🧠 **Competitive Programming** — Solved 285+ algorithmic problems in C++ across Codeforces (Pupil, 1288 Max) and LeetCode.
 
 ---
 
-### 🛠️ Tech Stack & Arsenal
+### 🛠️ Tech Stack
 
 <p align="left">
-  <strong>Data Analytics & BI:</strong><br/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-</p>
-
-<p align="left">
-  <strong>Backend & Engineering:</strong><br/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <strong>AI & Cloud:</strong><br/>
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 </p>
 
 <p align="left">
-  <strong>Frontend & Web:</strong><br/>
+  <strong>Backend & Databases:</strong><br/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+</p>
+
+<p align="left">
+  <strong>Frontend & Testing:</strong><br/>
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
   <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jasmine-8A4182?style=flat-square&logo=jasmine&logoColor=white" />
 </p>
 
 ---
 
 ### 📌 Featured Repositories
 
-| Mission Archive | Stack | Description |
+| Project | Stack | Description |
 | :--- | :--- | :--- |
-| 🏯 [**Developer Portfolio**](https://github.com/Faresaymann/faresaymann.github.io) | `HTML5` `Tailwind` `JS` | Anime/Japanese-inspired responsive web portfolio with Formspree contact delivery. |
-| 📦 [**DDD Order Management**](https://github.com/Faresaymann/ddd-order-management) | `Java` `Spring Boot` `DDD` | Enterprise order processing system built with Domain-Driven Design and 70+ unit tests. |
-| 🛍️ [**E-Commerce Microservice**](https://github.com/Faresaymann/ecommerce-platform) | `Spring Boot` `PostgreSQL` | Secure Spring Boot backend API with JWT Auth, Stripe Payments, and Cloudinary processing. |
-| 🎓 [**CourseHub Backend**](https://github.com/Faresaymann/CourseHub) | `Node.js` `Express` `MongoDB` | RESTful API platform with role-based auth for online education portals. |
+| 🛍️ [**E-Commerce Platform Backend**](https://github.com/Faresaymann/ecommerce-platform) | `Java` `Spring Boot` `PostgreSQL` | Modular REST API with JWT/refresh-token auth, 3-tier RBAC, Stripe webhooks, Cloudinary uploads, and scheduled background jobs. |
+| 🎓 [**CourseHub Backend (Graduation Project)**](https://github.com/Faresaymann/CourseHub) | `Node.js` `Express` `MongoDB` | E-learning backend API with JWT auth, course/lesson management, automated PDF certificates, and Cloudinary storage. |
+| 🎮 [**Real-Time Multiplayer PWA**](https://github.com/Faresaymann/angular-tic-tac-toe-game) | `Angular` `TypeScript` `Firestore` | Installable PWA with Google Auth, real-time multiplayer, Jasmine unit tests, and a [Live Demo](https://tic-tac-toe-tau-nine-32.vercel.app/). |
+| 📦 [**DDD Order Management**](https://github.com/Faresaymann/ddd-order-management) | `Java` `Spring Boot` `JUnit 5` | Clean Architecture & Domain-Driven Design order system with Aggregate Roots, Domain Events, and unit tests. |
+| 🌐 [**Developer Portfolio**](https://github.com/Faresaymann/faresaymann.github.io) | `HTML` `Tailwind` `JS` | Responsive personal portfolio website showcasing projects and contact integration. |
 
 ---
 
